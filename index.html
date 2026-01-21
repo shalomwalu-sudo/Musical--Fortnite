@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music-Fortnite</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎵 Music-Fortnite</h1>
+</header>
+
+<main>
+
+<section id="home">
+    <button onclick="showSection('learn')">Learn</button>
+    <button onclick="showSection('practice')">Practice</button>
+    <button onclick="showSection('quiz')">Quiz</button>
+</section>
+
+<section id="learn" class="hidden">
+    <h2>Learn Musical Notes</h2>
+    <p>Tap a note to hear it</p>
+
+    <div class="note-buttons">
+        <button onclick="playNote('c')">C</button>
+        <button onclick="playNote('d')">D</button>
+        <button onclick="playNote('e')">E</button>
+        <button onclick="playNote('f')">F</button>
+        <button onclick="playNote('g')">G</button>
+        <button onclick="playNote('a')">A</button>
+        <button onclick="playNote('b')">B</button>
+    </div>
+
+    <button onclick="showSection('home')">⬅ Back</button>
+</section>
+
+<section id="practice" class="hidden">
+    <h2>Practice on Staff</h2>
+
+    <div class="staff-container">
+        <img src="assets/images/staff.png" class="staff-image">
+        <div id="note-c" class="note-dot"></div>
+        <div id="note-d" class="note-dot"></div>
+        <div id="note-e" class="note-dot"></div>
+        <div id="note-f" class="note-dot"></div>
+        <div id="note-g" class="note-dot"></div>
+        <div id="note-a" class="note-dot"></div>
+        <div id="note-b" class="note-dot"></div>
+    </div>
+
+    <div class="note-buttons">
+        <button onclick="playNoteHighlight('c')">C</button>
+        <button onclick="playNoteHighlight('d')">D</button>
+        <button onclick="playNoteHighlight('e')">E</button>
+        <button onclick="playNoteHighlight('f')">F</button>
+        <button onclick="playNoteHighlight('g')">G</button>
+        <button onclick="playNoteHighlight('a')">A</button>
+        <button onclick="playNoteHighlight('b')">B</button>
+    </div>
+
+    <button onclick="showSection('home')">⬅ Back</button>
+</section>
+
+<section id="quiz" class="hidden">
+    <h2>Quiz</h2>
+
+    <img id="quiz-image" class="quiz-img">
+
+    <div class="note-buttons">
+        <button onclick="checkAnswer('c')">C</button>
+        <button onclick="checkAnswer('d')">D</button>
+        <button onclick="checkAnswer('e')">E</button>
+    </div>
+
+    <p id="quiz-result"></p>
+
+    <button onclick="showSection('home')">⬅ Back</button>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
